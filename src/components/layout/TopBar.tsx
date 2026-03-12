@@ -90,7 +90,7 @@ export default function TopBar() {
   };
 
   return (
-    <header className="fixed top-0 z-30 flex h-14 items-center gap-4 border-b border-border bg-card px-4">
+    <header className="sticky top-0 z-30 flex h-14 items-center gap-4 border-b border-border bg-card px-4">
       <button
         onClick={toggleSidebar}
         className={cn(sidebarOpen && "hidden lg:block" ,"rounded-md p-2 text-muted-foreground hover:bg-muted lg:hidden")}
